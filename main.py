@@ -1,10 +1,13 @@
-"""make.fun entry: Describe Your Cat in One Line - this cat and no other."""
+"""make.fun entry: Describe Your Cat in One Line.
+
+This cat and no other: looks, behaviour, crimes and all.
+"""
 import os
 
 LINE = (
     "Miso is a four-kilo landlord who collects rent in chin scratches, pays "
-    "it back in 3 AM hallway sprints, and has never knocked a glass off a "
-    "table she was not aiming at."
+    "it back in 3 AM hallway sprints, and has never once knocked a glass off "
+    "a table she was not aiming at."
 )
 
 def main() -> None:
