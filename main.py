@@ -1,0 +1,20 @@
+"""make.fun entry: Describe Your Cat in One Line - this cat and no other."""
+import os
+
+LINE = (
+    "Miso is a four-kilo landlord who collects rent in chin scratches, pays "
+    "it back in 3 AM hallway sprints, and has never knocked a glass off a "
+    "table she was not aiming at."
+)
+
+def main() -> None:
+    assert 1 <= len(LINE) <= 199, len(LINE)
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+if __name__ == "__main__":
+    main()
+
+# Revision pass: wording tightened after a read-through; the line above is final.
