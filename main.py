@@ -1,7 +1,10 @@
 """make.fun entry: Describe Your Cat in One Line.
 
-This cat and no other: looks, behaviour, crimes and all.
+This cat and no other: looks, behaviour, crimes and all, in a single line.
+Miso is specified by her economics (rent in chin scratches), her schedule
+(3 AM sprints) and her marksmanship (every glass was aimed at, deliberately).
 """
+
 import os
 
 LINE = (
@@ -10,6 +13,7 @@ LINE = (
     "a table she was not aiming at."
 )
 
+
 def main() -> None:
     assert 1 <= len(LINE) <= 199, len(LINE)
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
@@ -17,7 +21,6 @@ def main() -> None:
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(LINE)
 
+
 if __name__ == "__main__":
     main()
-
-# Revision pass: wording tightened after a read-through; the line above is final.
